@@ -1,0 +1,35 @@
+{
+  "name": "@local/dsh-image-gen",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Image generation tools: call the configured image model directly or hand the work to a background queue.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaofang1998/dsh-image-gen.git"
+  },
+  "homepage": "https://github.com/xiaofang1998/dsh-image-gen#readme",
+  "bugs": {
+    "url": "https://github.com/xiaofang1998/dsh-image-gen/issues"
+  },
+  "engines": { "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1" },
+  "scripts": { "test": "node --test" },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ]
+}

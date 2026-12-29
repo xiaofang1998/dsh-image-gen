@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Image generation",
+    "description": "Generates images from a prompt with the configured image model, inline in the conversation, and can hand a generation to a background queue while the conversation keeps working.",
+    "detail": "docs/DETAIL.md"
+  }
+}
