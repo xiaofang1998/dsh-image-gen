@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "生图",
-    "description": "用已配置的生图模型按提示词生成图片，直接显示在对话里；也可以把生图任务丢到后台队列，让对话继续。",
+    "description": "用已配置的生图模型按提示词生成图片，并在当前模型支持图片输入时内联显示；也可以交给后台队列并继续对话。提供同步的 image_generate、异步的 image_task 和查询状态的 image_task_status。默认路由为 cloudbase/hy-image-v3.5-preview，调用已配置的模型提供方；每次生成都会消耗该提供方的调用额度，图片保存到工作目录的 outputs/images（可改目录）并写入 DSH 附件库，附件写入失败时保留本地文件，后台任务记录在 $DSH_HOME/image-gen/jobs。只支持文生图，不支持参考图；画幅、分辨率和风格通过提示词请求，模型不保证完全遵守；4K 图超出附件库上限时只保留本地文件。",
     "detail": "docs/DETAIL.md"
   }
 }
